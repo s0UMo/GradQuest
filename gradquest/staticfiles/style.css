@@ -58,7 +58,8 @@ body {
   font-size:1.25rem;
   font-weight:700;
   letter-spacing:-0.02em;
-  color:var(--text-pri)
+  color:var(--text-pri);
+  text-decoration:none
 }
 .nav-links {
   display:flex;
@@ -527,11 +528,6 @@ input[type="file"]::file-selector-button:hover {
 }
 .login-nav-btn:hover {
   background:rgba(255,255,255,0.12)!important
-}
-.login-nav-btn.active {
-  background:var(--text-pri)!important;
-  color:var(--bg)!important;
-  border-color:var(--text-pri)!important
 }
 .logout-link {
   color:#f87171!important
